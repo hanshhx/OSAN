@@ -1,10 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="512" rx="120" fill="#0B1E36"/>
-  
-  <rect x="110" y="140" width="60" height="232" fill="#FFFFFF"/>
-  <rect x="230" y="140" width="60" height="232" fill="#FFFFFF"/>
-  <rect x="110" y="226" width="180" height="60" fill="#FFFFFF"/>
-  
-  <rect x="280" y="140" width="130" height="60" fill="#60A5FA"/>
-  <rect x="315" y="140" width="60" height="232" fill="#60A5FA"/>
+  <defs>
+    <style>
+      .bg { fill: #f2fcfc; }
+      .s-top { fill: #00b3b5; }
+      .s-bottom { fill: #004445; }
+      @media (prefers-color-scheme: dark) {
+        .bg { fill: #002223; }
+        .s-top { fill: #e6f9f9; }
+        .s-bottom { fill: #00b3b5; }
+      }
+    </style>
+  </defs>
+  <rect class="bg" width="512" height="512" rx="120" />
+  <path class="s-top" d="M352 144H208c-35.3 0-64 28.7-64 64v48h144v48H144v64h144c35.3 0 64-28.7 64-64v-48H208v-48h144v-64z"/>
+  <rect class="s-bottom" x="144" y="368" width="64" height="64" rx="16" />
+  <rect class="s-bottom" x="304" y="144" width="64" height="64" rx="16" />
 </svg>
